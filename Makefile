@@ -9,7 +9,7 @@ LDFLAGS =
 CPP = g++
 
 # Makefile settings - Can be customized.
-APPNAME = myapp
+APPNAME = triangleCalculator
 EXT = .cpp
 SRCDIR = src
 OBJDIR = obj

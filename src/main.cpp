@@ -14,22 +14,44 @@ int main(int argc, char ** argv)
     vector<Triangle> triangles;
     int N;
 
-    if (!(cin >> N)) return 0;
-
-    //loop for data triangle:
-    for (int i = 0; i < N; i++) {
-        float x1, y1, z1, x2, y2, z2, x3, y3, z3;
-        
-        if (cin >> x1 >> y1 >> z1 >> x2 >> y2 >> z2 >> x3 >> y3 >> z3) {
-            Point2D p1(x1, y1, z1);
-            Point2D p2(x2, y2, z2);
-            Point2D p3(x3, y3, z3);
-            triangles.push_back(Triangle(p1, p2, p3));
-        }
+    cout << endl << "===== TRIANGLE CLASSIFICATION TOOL (3D) =====" << endl;
+    cout << "Input jumlah segitiga yang ingin dianalisis: ";
+    if (!(cin >> N)) {
+        cout << "!! ERROR: PLEASE ENTER AN INTEGER !!" << endl;
+        return 1;
     }
-    //triangle type check:
+
+    cout << endl << "== Instruksi Input ==" << endl;
+    cout << "Untuk tiap segitiga, masukkan tiga titik koordinat x, y, dan z untuk setiap sudut segitiga tersebut." << endl;
+    cout << "Example: 0 0 0 [Enter]" << endl;
+
+    for (int i = 0; i < N; i++) {
+        float x[3], y[3], z[3];
+        
+        cout << "\n--- Segitiga ke-" << i + 1 << " ---" << endl;
+        
+        for (int p = 0; p < 3; p++) {
+            cout << "  Titik ke-" << p + 1 << " (x y z): ";
+            if (!(cin >> x[p] >> y[p] >> z[p])) {
+                cout << "!! ERROR: INVALID INPUT !!" << endl;
+                return 1;
+            }
+        }
+
+        triangles.push_back(Triangle(
+            Point2D(x[0], y[0], z[0]),
+            Point2D(x[1], y[1], z[1]),
+            Point2D(x[2], y[2], z[2])
+        ));
+        cout << endl;
+    }
+
+    cout << "=== RESULTS ===" << endl;
     for (size_t i = 0; i < triangles.size(); i++) {
+        cout << "Segitiga ke-" << i + 1 << " adalah: ";
         triangles[i].TriangleType();
     }
+    cout << endl;
+
     return 0;
 }
