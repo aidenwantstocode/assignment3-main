@@ -2,4 +2,31 @@
 
 ## About
 
-## Changlogs
+This program functions as a triangle type classificator/checker.
+
+## Changelogs
+
+### pre-0.3
+
+- Changes in `triangles.hpp`
+    - Added `#include "point2d.hpp"` to ensure compatibility and resolve dependencies.
+    - Implementing encapsulation by wrapping the class in `namespace geom {}` just like before.
+    - Added `calculateDistance` as a private method, which follows the principle of Abstraction.
+
+- Changes in `triangles.cpp`
+    - Implemented constructors and setters.
+    - Implemented the `calculateDistance` method using the `operator-`.
+    - Kept `TriangleType()` as an empty function for now to ensure the code compiles before we add the complex classification logic.
+
+### pre-0.1 & pre-0.2
+
+- Changes in `point2d.hpp`:
+    - Implemented nemaspace geom {} for ease of use and reliability.
+    - Fixed a fatal logic error in the setter functions where `SetY` and `SetZ` were assigning their input values to the `_x` variable.
+- Changes in `point2d.cpp`:
+    - Implemented nemaspace geom {} for ease of use and reliability.
+    - Created a temporary Point2D out object and using the SetX/Y/Z methods. This ensures that `out.SetY` and `out.SetZ` will now correctly update the distinct Y and Z members rather than overwriting X.
+- Changes in `makefile`:
+    - Defined `CPP = g++` to ensure the preprocessor can generate dependency files without error.
+- Changes in `.gitignore`
+    - Ensured that the obj/ folder, compiled .exe files, and .d dependency files remain local and do not clutter the remote repository.
