@@ -6,6 +6,13 @@ This program functions as a triangle type classificator/checker.
 
 ## Changelogs
 
+### pre-0.5
+
+- Changes in `main.cpp`:
+    - Corrected the header from `"include/triangle.hpp"` to `"include/triangles.hpp"` to match the actual filename in the project structure.
+    - Applied using `namespace geom;` to cleanly access project's user-defined functions.
+    - Implemented a loop that first reads the total number of triangles, captures 9 float variables for each of the three triangle's sides, and utilizes `std::vector::push_back` to store as `Triangle` objects.
+
 ### pre-0.4
 
 - Changes in `triangles.cpp`
