@@ -6,6 +6,7 @@
 CC = g++
 CXXFLAGS = -std=c++11 -Wall
 LDFLAGS = 
+CPP = g++
 
 # Makefile settings - Can be customized.
 APPNAME = myapp

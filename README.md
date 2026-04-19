@@ -1,9 +1,7 @@
 # Programming Assignment 3: Simple STL
 
 Pada programming assignment kali ini Anda diminta untuk mengimplementasikan kode program untuk dapat menentukan apakah suatu Segitiga 
-(Triangle) adalah segitiga "sama kaki", "sama sisi", "siku-siku", atau "sembarang". Anda diberikan kode template dengan dua kelas 
-berbeda yaitu Point2D dan Triangle. Sesuai dengan namanya, kelas Point2D digunakan untuk mendefinisikan suatu poin dalam sumbu 2D (x dan y)
-dan kelas Triangle digunakan untuk mendefinisikan suatu segitiga beserta propertinya.
+(Triangle) adalah segitiga "sama kaki", "sama sisi", "siku-siku", atau "sembarang". Anda diberikan kode template dengan dua kelas berbeda yaitu Point2D dan Triangle. Sesuai dengan namanya, kelas Point2D digunakan untuk mendefinisikan suatu poin dalam sumbu 2D (x dan y) dan kelas Triangle digunakan untuk mendefinisikan suatu segitiga beserta propertinya.
 
 ## Langkah-langkah yang perlu dilakukan
 
